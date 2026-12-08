@@ -90,11 +90,20 @@ Added in `additions.css`:
   market as a `small-heading`, a one- or two-word verdict in `display-6`,
   one line of proof in `body-small`. Six across, three under 1200 wide,
   one on a phone.
+- **Findings.** `.findings` holds four `.finding` cards, two across: a
+  big figure in `display-3 stat-num`, the finding in `display-5`, one line
+  of proof in `body-small`. The overview's short version.
+- **Data links.** `.data-links` holds two outlined `a.data-link` boxes,
+  one per spreadsheet: a "Download the data" label, the sheet's name, what
+  is in it, and "Open the spreadsheet". The whole box is the link.
 - **Links.** `a.link` reads as an underlined label. `.links` sets a row of
   them. A link still marked `data-pending` has no address yet.
 
 ## Copy
 
+- The page speaks to Pet Paradise directly: "your resorts", "you".
+- "Competitors" means Dogtopia, Camp Bow Wow and Best Friends Pet Hotel
+  combined. Say so where a figure uses it. Never "chains".
 - Sentence case for every heading.
 - Headlines state the finding in words and carry no numbers. Numbers go
   in the body, the stats and the tables.
