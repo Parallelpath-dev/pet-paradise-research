@@ -19,6 +19,7 @@ assets/css/research.css    the Bonnie stylesheet, unchanged
 assets/css/additions.css   every rule added for this page
 assets/fonts/              IBM Plex, with its Open Font License
 assets/img/                images, if any are added
+assets/favicon.svg         the Parallel Path P, Cadet on light tabs, Linen on dark
 .nojekyll                  tells GitHub Pages to serve the files as they are
 ```
 
