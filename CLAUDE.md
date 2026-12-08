@@ -14,7 +14,7 @@ no file paths on the page.
 ## Files
 
 ```
-index.html                 the page, a hero and ten sections
+index.html                 the page, a hero and five sections
 assets/css/research.css    the Bonnie stylesheet, unchanged
 assets/css/additions.css   every rule added for this page
 assets/fonts/              IBM Plex, with its Open Font License
@@ -86,6 +86,12 @@ Added in `additions.css`:
 - **Frame logos.** `.frame-logo` holds the wordmark or the badge as an
   inline `<svg><use></svg>`, from the symbols at the top of the body.
 - **Tiles** grow with their text instead of keeping the deck's ratio.
+- **Verdict strip.** `.verdicts` holds one `.verdict` per market: the
+  market as a `small-heading`, a one- or two-word verdict in `display-6`,
+  one line of proof in `body-small`. Six across, three under 1200 wide,
+  one on a phone.
+- **Links.** `a.link` reads as an underlined label. `.links` sets a row of
+  them. A link still marked `data-pending` has no address yet.
 
 ## Copy
 
