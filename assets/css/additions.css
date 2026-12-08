@@ -1,0 +1,51 @@
+/* Pet Paradise additions. Loaded after research.css, which stays as
+   Michael shipped it. Every rule here reads the ground's own values
+   (--bg, --ink, --mark, --tile), so it works on any ground. */
+
+/* ---------- FRAME LOGOS ----------
+   The Parallel Path wordmark in the top line and the P badge in the
+   footer line. No links. They take the ground's ink. */
+.frame-logo { display: flex; align-items: center; }
+.frame-logo svg { display: block; height: clamp(0.95rem, 1.1vw, 1.3rem); width: auto; fill: currentColor; }
+.frame-badge svg { height: clamp(1.4rem, 1.6vw, 1.9rem); }
+
+/* ---------- HEAT TABLE ----------
+   A data table whose cells fill with the accent in proportion to the
+   value. --v on a cell is the value, 0 to 100. Cells at 45 and over
+   take .hot so the figure flips to the ground color and stays legible. */
+.heat td.v {
+  background: color-mix(in srgb, var(--mark) calc(var(--v, 0) * 0.85%), transparent);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.heat td.v.hot { color: var(--bg); }
+.heat thead th.v { text-align: center; padding-left: 0.75rem; padding-right: 0.75rem; white-space: normal; min-width: 7em; }
+.heat td + td.v, .heat th + td.v { border-left: 2px solid var(--bg); }
+
+/* A caption or note under a table or bars. */
+.note { max-width: 46em; }
+
+/* Bars with a group label: a small heading row above each pair. */
+.bars .bar-group {
+  grid-column: 1 / -1;
+  margin-top: var(--flow);
+}
+.bars .bar-group:first-child { margin-top: 0; }
+
+/* Tiles hold longer lines here than in the deck, so let them grow. */
+.tile { aspect-ratio: auto; min-height: clamp(14rem, 22vw, 26rem); }
+
+/* Big number with words in it, such as "14 of 21". */
+.big-stat .stat-num { white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .heat thead th.v { min-width: 5.5em; }
+}
+
+@media print {
+  .heat td.v { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .heat td.v, .heat td.v.hot { color: #000; background: color-mix(in srgb, #000 calc(var(--v, 0) * 0.25%), transparent); }
+  .tile { min-height: 0; }
+}
